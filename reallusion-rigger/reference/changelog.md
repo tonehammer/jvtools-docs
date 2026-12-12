@@ -5,6 +5,13 @@ order: 70
 
 # Changelog
 
+## Version 1.3.1
+<p style="font-size:0.75rem; font-weight:400; opacity:0.38; letter-spacing:0.02em; margin:-0.85rem 0 1.2rem;">12 December 2026</p>
+
+* **Fixed:** on knock-kneed or bow-legged characters, lifting an IK foot no longer swings the knee sideways.
+* **Fixed:** legs that rest almost straight keep their thigh length when the knee bends in IK.
+* Existing rigs: delete the rig node and press **Build Character** to pick both up.
+
 ## Version 1.3
 <p style="font-size:0.75rem; font-weight:400; opacity:0.38; letter-spacing:0.02em; margin:-0.85rem 0 1.2rem;">25 November 2026</p>
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## Version 1.3.2
+<p style="font-size:0.75rem; font-weight:400; opacity:0.38; letter-spacing:0.02em; margin:-0.85rem 0 1.2rem;">13 December 2026</p>
+
+* **Fixed:** on Houdini 22.0.530, legs no longer rest twisted in IK, and IK and FK match at rest.
+* **Fixed:** switching a leg from FK to IK no longer shifts the knee on knock-kneed and bow-legged characters.
+* **Fixed:** lifting an IK foot forward on a clip no longer flips the leg.
+* **Fixed:** an arm that is straight in the clip no longer twists when its IK hand is moved.
+* Existing rigs: delete the rig node and press **Build Character** to pick these up.
+
 ## Version 1.3.1
 <p style="font-size:0.75rem; font-weight:400; opacity:0.38; letter-spacing:0.02em; margin:-0.85rem 0 1.2rem;">12 December 2026</p>
 
